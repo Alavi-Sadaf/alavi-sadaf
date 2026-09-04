@@ -7,7 +7,7 @@
 
 - 💬 Ask me about **React js, Next js. Node js, MongoDB**
 
-- 📫 How to reach me **alavialsadaf66@gmail.com**
+- 📫 How to reach me **alavi@synthetixlab.me**
 
 - 📄 Know about my experiences [https://docs.google.com/document/d/10Ip2Q2zL7TKnhiCPhndYj9XFT6ZRd_YAZC9dxJOftw0/edit?usp=sharing](https://docs.google.com/document/d/10Ip2Q2zL7TKnhiCPhndYj9XFT6ZRd_YAZC9dxJOftw0/edit?usp=sharing)
 
